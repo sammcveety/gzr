@@ -34,7 +34,7 @@ Gem::Specification.new do |spec|
   spec.description   = %q{This tool will help manage the content of a Looker instance.}
   spec.homepage      = "https://github.com/looker-open-source/gzr"
 
-  spec.required_ruby_version = '>= 2.3.0'
+  spec.required_ruby_version = '>= 3.2.0'
 
   # Prevent pushing this gem to RubyGems.org. To allow pushes either set the 'allowed_push_host'
   # to allow pushing to a single host or delete this section to allow pushing to any host.
@@ -52,20 +52,21 @@ Gem::Specification.new do |spec|
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "tty-reader", "~> 0.9.0"
-  spec.add_dependency "tty-table", "~> 0.12.0"
-  spec.add_dependency "tty-tree", "~> 0.4.0"
-  spec.add_dependency "pastel", "~> 0.8.0"
+  spec.add_dependency "tty-reader", "~> 0.9"
+  spec.add_dependency "tty-table", "~> 0.12"
+  spec.add_dependency "tty-tree", "~> 0.4"
+  spec.add_dependency "pastel", "~> 0.8"
   spec.add_runtime_dependency 'thor', '~> 1.1', '>= 1.1.0'
-  spec.add_dependency 'netrc', "~> 0.11.0"
-  spec.add_runtime_dependency 'rubyzip', '~> 1.3', '>= 1.3.0'
-  spec.add_dependency 'faraday', "~> 2.7.8"
+  spec.add_dependency 'netrc', "~> 0.11"
+  spec.add_runtime_dependency 'rubyzip', '~> 2.3'
+  spec.add_dependency 'base64', '~> 0.2'
+  spec.add_dependency 'faraday', "~> 2.7"
   spec.add_dependency 'faraday-multipart', '~> 1.0'
   spec.add_dependency 'looker-sdk', "~> 0.1.6"
   spec.add_runtime_dependency 'net-http-persistent', '~> 4.0', '>= 4.0.1'
 
   spec.add_development_dependency 'bundler', '~> 2.2', '>= 2.2.10'
-  spec.add_development_dependency 'rake', '~> 12.3', '>= 12.3.3'
+  spec.add_development_dependency 'rake', '~> 13.0'
   spec.add_development_dependency "rspec", "~> 3.0"
   spec.add_development_dependency "rspec_junit_formatter"
 end

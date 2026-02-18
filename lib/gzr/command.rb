@@ -1,4 +1,4 @@
-# The MIT icense (MIT)
+# The MIT License (MIT)
 
 # Copyright (c) 2023 Mike DeAngelo Google, Inc.
 

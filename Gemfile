@@ -19,9 +19,7 @@
 # IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 # CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-RUBY_VERSION = File.read(File.join(File.dirname(__FILE__), '.ruby-version')).split('-').last.chomp
-
-ruby '2.7.7', engine: 'ruby', engine_version: '2.7.7'
+ruby File.read(File.join(File.dirname(__FILE__), '.ruby-version')).strip
 
 source "https://rubygems.org"
 
@@ -29,4 +27,3 @@ git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
 
 # Specify your gem's dependencies in gzr.gemspec
 gemspec
-
